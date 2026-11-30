@@ -162,8 +162,8 @@ def main_menu(chat_id=None):
 
 
 def send_terms_prompt(chat_id):
-    privacy_url = settings.get("privacy_url", "https://telegra.ph/POLITIKA-KONFIDENCIALNOSTI-PO-RABOTE-S-PERSONALNYMI-DANNYMI-POLZOVATELEJ-11-30-5")
-    offer_url = settings.get("offer_url", "https://telegra.ph/1-Terminy-i-opredeleniya-11-30")
+  privacy_url = ("privacy_url", "https://telegra.ph/POLITIKA-KONFIDENCIALNOSTI-PO-RABOTE-S-PERSONALNYMI-DANNYMI-POLZOVATELEJ-11-30-5")
+    offer_url = ("offer_url", "https://telegra.ph/1-Terminy-i-opredeleniya-11-30")
 
     markup = types.InlineKeyboardMarkup(row_width=1)
     markup.add(
