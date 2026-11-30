@@ -13,6 +13,7 @@ BOT_TOKEN = "9273558570:AAGvRirPKhCJDcJdxNE_AyloxaFLA7Uv63g"
 ADMIN_IDS = [1339351763, 1587266809]
 MAIN_ADMIN_ID = ADMIN_IDS[0]
 
+bot = telebot.TeleBot(BOT_TOKEN)
 # Если используете локальный VPN (например, v2rayN/Hiddify), раскомментируйте строку ниже и укажите его порт:
 # apihelper.proxy = {'https': 'http://127.0.0.1:10809'}
 
