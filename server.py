@@ -334,8 +334,9 @@ def reviews_button(message):
 
 @bot.message_handler(func=lambda m: not is_banned(m.chat.id) and m.text == "📄 Политика конфиденциальности")
 def documents_button(message):
-    privacy_url = settings.get("privacy_url", "https://telegra.ph/POLITIKA-KONFIDENCIALNOSTI-PO-RABOTE-S-PERSONALNYMI-DANNYMI-POLZOVATELEJ-11-29")
-    offer_url = settings.get("offer_url", "https://telegra.ph/1-Terminy-i-opredeleniya-11-29")
+    privacy_url = "https://telegra.ph/POLITIKA-KONFIDENCIALNOSTI-PO-RABOTE-S-PERSONALNYMI-DANNYMI-POLZOVATELEJ-11-30-5"
+    offer_url = "https://telegra.ph/1-Terminy-i-opredeleniya-11-30"
+
 
     markup = types.InlineKeyboardMarkup(row_width=1)
     markup.add(
