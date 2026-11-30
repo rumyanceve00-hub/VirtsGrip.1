@@ -162,8 +162,16 @@ def main_menu(chat_id=None):
 
 
 def send_terms_prompt(chat_id):
-    privacy_url = "https://https://telegra.ph/POLITIKA-KONFIDENCIALNOSTI-PO-RABOTE-S-PERSONALNYMI-DANNYMI-POLZOVATELEJ-11-30-5"
-    offer_url = "https://https://telegra.ph/1-Terminy-i-opredeleniya-11-30"
+    privacy_url = "https://telegra.ph/POLITIKA-KONFIDENCIALNOSTI-PO-RABOTE-S-PERSONALNYMI-DANNYMI-POLZOVATELEJ-11-30-5"
+    offer_url = "https://telegra.ph/1-Terminy-i-opredeleniya-11-30"
+
+    text = (
+        "Перед использованием бота ознакомьтесь с документами:\n\n"
+        f'• <a href="{privacy_url}">Политика конфиденциальности</a>\n'
+        f'• <a href="{offer_url}">Пользовательское соглашение (Оферта)</a>'
+    )
+    bot.send_message(chat_id, text, parse_mode="HTML", disable_web_page_preview=True)
+
 
 
     markup = types.InlineKeyboardMarkup(row_width=1)
